@@ -46,15 +46,16 @@ div[style*="z-index:2147483647"]{display:none!important}
 .staff-tools{display:grid;gap:22px}.staff-form,.staff-directory{border:1px solid #e6ece3;border-radius:17px;padding:20px;background:#fcfdfb}.staff-form h3,.staff-directory h3{margin:0 0 12px;font-size:15px}.staff-fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 14px}.staff-fields label{margin:10px 0}.staff-form button{margin-top:5px}.table-wrap{overflow-x:auto}.staff-directory table{min-width:720px}.staff-directory td,.staff-directory th{vertical-align:middle}.staff-directory select{margin:0;min-width:170px;padding:9px 10px;font-size:12px}.status{display:inline-flex;padding:5px 9px;border-radius:20px;font-size:10px;font-weight:800}.status.on{background:#e8f4e8;color:#286044}.status.off{background:#fbeceb;color:#a52c2c}.row-actions{display:flex;gap:6px;flex-wrap:wrap}.small-btn{padding:8px 10px;font-size:10px;border-radius:8px;white-space:nowrap}.danger-btn{background:#a94442}.danger-btn:hover{background:#8c302f}@media(max-width:600px){.staff-fields{grid-template-columns:1fr}.staff-form,.staff-directory{padding:15px}}\n/* Navigation and strict footer cleanup */
 footer,.footer,[class*="footer"],#footer{display:none!important}
 .app-shell{display:grid;grid-template-columns:252px minmax(0,1fr);gap:22px;align-items:start}
-.sidebar{position:sticky;top:18px;background:#fff;border:1px solid #e2e9df;border-radius:22px;padding:18px;box-shadow:0 12px 30px #1e3e290d}
-.sidebar-brand{display:flex;align-items:center;gap:10px;padding:5px 5px 18px;border-bottom:1px solid #edf1eb;margin-bottom:14px;color:#245b3f;font-size:11px;font-weight:850;letter-spacing:1px}
-.nav-caption{font-size:9px;font-weight:850;letter-spacing:1.5px;color:#8a998d;padding:10px 10px 8px}
+.sidebar{position:sticky;top:18px;background:linear-gradient(155deg,#173e2d 0%,#20543a 58%,#286044 100%);border:1px solid #28563d;border-radius:22px;padding:18px;box-shadow:0 16px 36px #173e2d30;color:#f5f8f1}
+.sidebar-brand{display:flex;align-items:center;gap:10px;padding:5px 5px 18px;border-bottom:1px solid #ffffff24;margin-bottom:14px;color:#f4f8ef;font-size:11px;font-weight:850;letter-spacing:1px}
+.sidebar-brand .brandmark{background:#ffffff18;color:#f5f8f1;box-shadow:inset 0 0 0 1px #ffffff25}
+.nav-caption{font-size:9px;font-weight:850;letter-spacing:1.5px;color:#b8cdbb;padding:10px 10px 8px}
 .nav-list{display:grid;gap:5px}
-.nav-item{display:flex;align-items:center;gap:11px;width:100%;text-align:left;background:transparent;color:#53675a;border-radius:11px;padding:11px 12px;font-size:12px;font-weight:700;box-shadow:none}
-.nav-item:hover{background:#f0f5ed;color:#245b3f;box-shadow:none;transform:none}
-.nav-item.active{background:#eaf2e6;color:#245b3f;box-shadow:inset 3px 0 #3f8053}
-.nav-symbol{width:24px;height:24px;display:grid;place-items:center;background:#f0f4ee;border-radius:8px;font-size:13px}
-.nav-item.active .nav-symbol{background:#dcebd8}
+.nav-item{display:flex;align-items:center;gap:11px;width:100%;text-align:left;background:transparent;color:#e0ebe0;border-radius:11px;padding:11px 12px;font-size:12px;font-weight:700;box-shadow:none}
+.nav-item:hover{background:#ffffff16;color:#fff;box-shadow:none;transform:none}
+.nav-item.active{background:#e5efdc;color:#1c4b32;box-shadow:inset 3px 0 #b5d38f}
+.nav-symbol{width:24px;height:24px;display:grid;place-items:center;background:#ffffff16;color:#e8f1e5;border-radius:8px;font-size:13px}
+.nav-item.active .nav-symbol{background:#d2e5c4;color:#1c4b32}
 .content-area{min-width:0}
 .module-view{background:#fff;border:1px solid #e2e9df;border-radius:24px;padding:30px;min-height:320px;box-shadow:0 12px 34px #1e3e2910}
 .module-view h2{font-size:25px;margin:9px 0}.module-view p{color:#7a897e;font-size:14px;line-height:1.65}
