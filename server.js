@@ -11,7 +11,7 @@ const app = express();
 const port = Number(process.env.PORT || 8080);
 const { Pool } = pg;
 const pool = new Pool({ connectionString: process.env.DATABASE_URL, max: 5, connectionTimeoutMillis: 10000 });
-const jwtSecret = process.env.JWT_SECRET || crypto.randomBytes(48).toString("hex");
+const jwtSecret = process.env.JWT_SECRET || crypto.createHash("sha256").update("blessed-dairies-session-v1:" + process.env.DATABASE_URL).digest("hex");
 app.set("trust proxy", 1);
 app.use(helmet({ contentSecurityPolicy: false }));
 app.use(express.json({ limit: "32kb" }));
