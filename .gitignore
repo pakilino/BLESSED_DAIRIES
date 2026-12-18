@@ -1,0 +1,19 @@
+# Dependencies and generated output
+node_modules/
+coverage/
+dist/
+build/
+
+# Runtime logs and local environment configuration
+*.log
+.env
+.env.*
+!.env.example
+
+# Deployment secrets, backups, and local database material
+.security/
+.security-backups/
+*.dump
+*.sql.gz
+*.sqlite
+*.sqlite3
